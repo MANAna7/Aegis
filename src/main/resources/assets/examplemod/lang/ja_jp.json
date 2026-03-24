@@ -1,0 +1,13 @@
+{
+  "itemGroup.aegis.aegis_tab": "Aegis",
+
+  "item.aegis.phantom_helmet": "ファントムヘルメット",
+  "item.aegis.phantom_chestplate": "ファントムチェストプレート",
+  "item.aegis.phantom_leggings": "ファントムレギンス",
+  "item.aegis.phantom_boots": "ファントムブーツ",
+
+  "effect.aegis.attack_boost": "攻撃",
+  "skill.aegis.attack_boost": "攻撃力増加",
+  "skill.aegis.defense_boost": "防御力増加",
+  "tooltip.aegis.skill_points": "さらに付与されるスキル："
+}

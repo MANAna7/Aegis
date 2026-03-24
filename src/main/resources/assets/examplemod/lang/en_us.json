@@ -1,13 +1,13 @@
 {
-  "itemGroup.examplemod": "Example Mod Tab",
-  "block.examplemod.example_block": "Example Block",
-  "item.examplemod.example_item": "Example Item",
+  "itemGroup.aegis.aegis_tab": "Aegis",
 
-  "examplemod.configuration.title": "Example Mod Configs",
-  "examplemod.configuration.section.examplemod.common.toml": "Example Mod Configs",
-  "examplemod.configuration.section.examplemod.common.toml.title": "Example Mod Configs",
-  "examplemod.configuration.items": "Item List",
-  "examplemod.configuration.logDirtBlock": "Log Dirt Block",
-  "examplemod.configuration.magicNumberIntroduction": "Magic Number Text",
-  "examplemod.configuration.magicNumber": "Magic Number"
+  "item.aegis.phantom_helmet": "Phantom Helmet",
+  "item.aegis.phantom_chestplate": "Phantom Chestplate",
+  "item.aegis.phantom_leggings": "Phantom Leggings",
+  "item.aegis.phantom_boots": "Phantom Boots",
+
+  "effect.aegis.attack_boost": "Attack Boost",
+  "skill.aegis.attack_boost": "Attack Boost",
+  "skill.aegis.defense_boost": "Defense Boost",
+  "tooltip.aegis.skill_points": "Skill Points:"
 }
