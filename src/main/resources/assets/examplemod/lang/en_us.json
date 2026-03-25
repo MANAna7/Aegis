@@ -1,6 +1,9 @@
 {
   "itemGroup.aegis.aegis_tab": "Aegis",
 
+  "container.aegis.rune_decoder": "Rune Decoder",
+
+
   "item.aegis.phantom_helmet": "Phantom Helmet",
   "item.aegis.phantom_chestplate": "Phantom Chestplate",
   "item.aegis.phantom_leggings": "Phantom Leggings",

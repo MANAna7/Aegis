@@ -93,6 +93,13 @@ public abstract class BaseModMenu extends AbstractContainerMenu {
                     hotbarStartY));
         }
     }
+    /**
+     * mayPlace()等をオーバーライドしたSlotItemHandlerのサブクラスを使うときに
+     */
+    protected Slot addCustomSlot(Slot slot) {
+        customSlotCount++;
+        return addSlot(slot);
+    }
 
     /**
      * プレイヤーインベントリ配置,overloadで描画座標の位置変更可能

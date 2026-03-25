@@ -30,6 +30,7 @@ public class ModCreativeTabRegister {
                         output.accept(ModArmorRegister.PHANTOM_BOOTS.get());
                         // 新アイテムはここに追加、こういう感じ↓
                         output.accept(ModItemRegister.RUNE_TABLET.get());
+                        output.accept(ModItemRegister.RUNE_DECODER_ITEM.get());
                     })
                     .build());
 }

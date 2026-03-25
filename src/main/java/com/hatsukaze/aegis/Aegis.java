@@ -15,6 +15,9 @@ public class Aegis {
 
     public Aegis(IEventBus modEventBus, ModContainer modContainer) {
         // --- Register層 ---
+        ModBlockRegister.BLOCKS.register(modEventBus);
+        ModBlockEntityRegister.BLOCK_ENTITYS.register(modEventBus);
+        ModGuiRegister.MENUS.register(modEventBus);
         ModArmorRegister.ITEMS.register(modEventBus);
         //ModItemRegister.ITEMS.register(modEventBus);に使うデータコンポーネントだから、
         //参照されるものを先に登録しておいて処理の順番をきれいにそろえる！（一応）

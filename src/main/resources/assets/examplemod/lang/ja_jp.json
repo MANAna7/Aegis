@@ -1,6 +1,8 @@
 {
   "itemGroup.aegis.aegis_tab": "Aegis",
 
+  "container.aegis.rune_decoder": "解析台",
+
   "item.aegis.phantom_helmet": "ファントムヘルメット",
   "item.aegis.phantom_chestplate": "ファントムチェストプレート",
   "item.aegis.phantom_leggings": "ファントムレギンス",

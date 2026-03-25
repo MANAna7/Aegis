@@ -6,11 +6,15 @@ import com.hatsukaze.aegis.rune.RuneRegistry;
 import com.hatsukaze.aegis.rune.RuneTabletItem;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.neoforged.neoforge.registries.DeferredHolder;
+import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.util.function.Supplier;
+
+import static com.hatsukaze.aegis.register.ModBlockRegister.RUNE_DECODER;
 
 public class ModItemRegister {
 
@@ -35,6 +39,10 @@ public class ModItemRegister {
                                             ResourceLocation.fromNamespaceAndPath("aegis", "ink_blaze"))
                             ),
                             RUNE_REGISTRY));
+
+    public static final DeferredHolder<Item, BlockItem> RUNE_DECODER_ITEM =
+            ITEMS.register("rune_decoder",
+                    () -> new BlockItem(ModBlockRegister.RUNE_DECODER.get(), new Item.Properties()));
 
     private static <T extends Item> DeferredHolder<Item, T> register(String name, Supplier<T> item) {
         return ITEMS.register(name, item);
